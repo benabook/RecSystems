@@ -1,0 +1,177 @@
+**REPLIT COPY UPDATE PROMPT**
+
+---
+
+Replace all website copy with the following text. Keep the existing design, layout, and styling exactly as is. Only update the text content:
+
+**HEADER:**
+- Top right small text: "ALWAYS IMPROVING"
+- Phone number: "+1 (612) 555-0000"
+
+**HERO SECTION:**
+
+Main Headline:
+"AI systems that answer your phone and book jobs."
+
+Subheadline:
+"For service businesses that can't afford to miss calls. Our AI handles every inquiry 24/7, books appointments, and gets smarter every month. You just show up and do the work."
+
+**SECTION: THE PROBLEM**
+
+Headline:
+"Your phone rang 47 times last month after 6pm."
+
+Body text:
+"You missed 32 of them.
+
+That's a furnace not fixed. A roof not replaced. A water heater someone else installed.
+
+At $350 per average job, you left $11,200 on the table. Last month alone.
+
+Not because you're bad at business. Because you were on another job. Or eating dinner. Or sleeping."
+
+**Your business right now:**
+
+"9:47am: You're halfway through an install. Phone rings. You glance at it. Unknown number. Let it go to voicemail. They don't leave one.
+
+2:15pm: Emergency call comes in while you're at the supply house. You call back 20 minutes later. 'Thanks, but we already called someone else.'
+
+4:58pm Friday: You finally check voicemail. Three people asked for quotes. Two days ago."
+
+**The actual cost:**
+
+"A $2M/year HVAC company misses an average of 40-60 calls per month.
+
+40 calls × 60% book rate × $350 ticket = $8,400/month walking away.
+
+$100,800/year in lost revenue.
+
+While you're fixing someone else's furnace."
+
+**SECTION: THE SOLUTION**
+
+Headline:
+"We built AI that works like your best receptionist. Except it never sleeps."
+
+What it does:
+
+"📞 Answers Every Call
+After hours. Weekends. When you're on a job. 24/7 coverage. Zero missed opportunities.
+
+📅 Books Appointments
+Collects info, checks your availability, books the job. Customer gets confirmation. You get notified.
+
+🚨 Handles Emergencies
+Qualifies urgency. Routes to on-call tech immediately. Customer knows help is coming.
+
+📊 Gets Smarter
+Every month, AI models improve. Your system automatically captures the upgrade. Better answers. Faster booking. No additional cost.
+
+💰 Tracks Everything
+Every call logged. Every booking tracked. Weekly report shows exactly how much revenue you recovered."
+
+**SECTION: PROOF**
+
+Headline:
+"Last month, our systems captured $847,000 in jobs that would have been missed."
+
+Real numbers:
+
+"Mike's HVAC (Minneapolis)
+- Calls after hours: 73/month
+- Captured by AI: 68 (93%)
+- Appointments booked: 41
+- Revenue recovered: $14,350/month
+- Cost of system: $497/month
+- ROI: 29x
+
+Superior Plumbing (St. Paul)
+- Weekend calls missed before AI: 34/month
+- Weekend calls answered now: 34 (100%)
+- Jobs booked: 23
+- Revenue recovered: $8,970/month
+- Paid for itself in 4 days
+
+Precision Electric (Bloomington)
+- After-hours inquiries: 52/month
+- Converted to booked appointments: 31
+- Average ticket: $425
+- Monthly recovered revenue: $13,175
+- System paid for itself Week 1"
+
+**SECTION: HOW IT WORKS**
+
+"1. We Install (2 hours of your time, max)
+One call with you. We set up the AI. Connect to your calendar. Write the scripts. Test everything.
+
+2. It Goes Live (7 days)
+AI starts answering calls. You monitor for a week. See the bookings roll in.
+
+3. You Make More Money (Forever)
+That's it. That's the whole thing. Calls get answered. Jobs get booked. Revenue goes up.
+
+No new phone number. No training required. No ongoing work."
+
+**SECTION: THE DIFFERENCE**
+
+Headline:
+"Most AI systems stay frozen in time. Ours get smarter."
+
+Body:
+"Here's what nobody tells you about AI: Every 6-12 months, AI models improve 40-100%.
+
+Companies with static systems stay stuck. They paid $5,000 for AI that handles calls the same way forever.
+
+Our clients? Their systems automatically upgrade. When GPT-5 launches. When Claude 4 ships. When models get better at understanding accents, handling objections, booking faster.
+
+Your investment appreciates instead of depreciates.
+
+Month 1: AI handles 65% of calls successfully
+Month 6: 78% (automatic improvement)
+Month 12: 87% (automatic improvement)
+
+Same system. Zero additional cost. Compounding performance."
+
+**SECTION: PRICING**
+
+"Setup: $2,997
+- Complete AI phone system
+- Integration with your calendar/CRM
+- Custom scripts for your business
+- 1 week of monitoring and optimization
+- Live in 7 days
+
+Monthly: $497
+- Unlimited call handling
+- Automatic model upgrades
+- Weekly performance reports
+- System maintenance
+- Priority support
+
+Guarantee: Capture 20+ calls in first 60 days or full refund + $500 for your time."
+
+**FINAL CTA:**
+
+Headline:
+"Talk to our AI right now."
+
+Body:
+"This phone number? Answered by the same AI we'll build for you.
+
+Call it. Ask questions. See how it works.
+
+If you like it, we'll build one for your business."
+
+Large phone number (make it very prominent):
+"+1 (612) 555-0000"
+
+Secondary CTA text:
+"Or book a 15-minute call: [link]"
+
+**FOOTER:**
+"Recursive Systems © 2025
+Minneapolis, Minnesota"
+
+---
+
+Keep all existing styling, fonts, colors, and layout. Only replace the text content with the above copy.
